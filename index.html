@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>متجر الدنقلاوي - Al-Dongolawi Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📱</span>
+                <span class="logo-text">متجر الدنقلاوي</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#products" class="nav-link">المنتجات</a></li>
+                <li><a href="#about" class="nav-link">عن المتجر</a></li>
+                <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-btn" id="langToggle" title="تغيير اللغة">EN</button>
+                <a href="admin.html" class="admin-btn" title="لوحة التحكم">🔐</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="القائمة">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">أحدث الهواتف الذكية</h1>
+            <p class="hero-subtitle">أفضل الأسعار في السودان - ضمان وجودة عالية</p>
+            <div class="hero-badges">
+                <span class="badge">🚚 توصيل سريع</span>
+                <span class="badge">✅ ضمان حقيقي</span>
+                <span class="badge">💰 أسعار منافسة</span>
+            </div>
+            <a href="#products" class="cta-button">تصفح المنتجات</a>
+        </div>
+        <div class="hero-image">
+            <div class="floating-phone">📱</div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="section-header">
+            <h2 class="section-title">منتجاتنا</h2>
+            <p class="section-subtitle">تشكيلة مميزة من أحدث الهواتف</p>
+        </div>
+        
+        <!-- Search and Filter Bar -->
+        <div class="products-toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="ابحث عن هاتف..." 
+                    class="search-input"
+                >
+            </div>
+            <div class="sort-buttons">
+                <button class="sort-btn active" data-sort="newest">الأحدث</button>
+                <button class="sort-btn" data-sort="price-low">الأقل سعراً</button>
+                <button class="sort-btn" data-sort="price-high">الأعلى سعراً</button>
+            </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <div class="loading-spinner" id="loadingSpinner">
+                <div class="spinner"></div>
+                <p>جاري تحميل المنتجات...</p>
+            </div>
+        </div>
+        <div class="no-products" id="noProducts" style="display: none;">
+            <div class="no-products-content">
+                <p class="no-products-icon">📭</p>
+                <p class="no-products-text">لا توجد منتجات حالياً</p>
+                <p class="no-products-subtext">سيتم إضافة المنتجات قريباً</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-content">
+            <h2 class="section-title">عن متجر الدنقلاوي</h2>
+            <p class="about-text">
+                متجر الدنقلاوي من أكبر متاجر الهواتف في السودان. نوفر أحدث الأجهزة بأفضل الأسعار مع ضمان حقيقي وخدمة عملاء متميزة.
+            </p>
+            <div class="about-features">
+                <div class="feature-card">
+                    <span class="feature-icon">📍</span>
+                    <h3>موقعنا</h3>
+                    <p>الخرطوم - أم درمان - سوق صابرين</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">🔧</span>
+                    <h3>ضمان</h3>
+                    <p>ضمان حقيقي على جميع الأجهزة</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">💳</span>
+                    <h3>دفع آمن</h3>
+                    <p>طرق دفع متعددة وآمنة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-content">
+            <h2 class="section-title">اتصل بنا</h2>
+            <p class="section-subtitle">نحن هنا لخدمتك في أي وقت</p>
+            
+            <div class="contact-cards">
+                <a href="https://wa.me/249922438031" class="contact-card whatsapp-card" target="_blank">
+                    <span class="contact-icon">💬</span>
+                    <h3>واتساب</h3>
+                    <p>+249 92 243 8031</p>
+                    <span class="contact-badge">الأسرع</span>
+                </a>
+                
+                <a href="tel:+249922438031" class="contact-card call-card">
+                    <span class="contact-icon">📞</span>
+                    <h3>اتصال هاتفي</h3>
+                    <p>+249 92 243 8031</p>
+                    <span class="contact-badge">متاح 24/7</span>
+                </a>
+                
+                <div class="contact-card location-card">
+                    <span class="contact-icon">📍</span>
+                    <h3>موقع المتجر</h3>
+                    <p>أم درمان - سوق صابرين</p>
+                    <span class="contact-badge">زرونا</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>متجر الدنقلاوي</h3>
+                <p>أحدث الهواتف الذكية بأفضل الأسعار في السودان</p>
+                <p>📍 الخرطوم - أم درمان - سوق صابرين</p>
+            </div>
+            <div class="footer-section">
+                <h3>تواصل معنا</h3>
+                <a href="https://wa.me/249922438031" class="whatsapp-footer-btn" target="_blank">
+                    <span>💬 واتساب</span>
+                    <span>+249 92 243 8031</span>
+                </a>
+            </div>
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#products">المنتجات</a></li>
+                    <li><a href="#about">عن المتجر</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 متجر الدنقلاوي - جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/249922438031?text=مرحباً، أريد الاستفسار عن المنتجات" class="whatsapp-float" target="_blank" title="تواصل معنا عبر واتساب">
+        <span class="whatsapp-float-icon">💬</span>
+        <span class="whatsapp-float-pulse"></span>
+    </a>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay" id="quickViewModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">✕</button>
+            <div class="modal-body" id="modalBody">
+            </div>
+        </div>
+    </div>
+
+    <!-- Supabase CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <!-- App JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
